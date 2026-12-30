@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0-beta.1",
-  "notes": "First public pre-release.\n\n- Updates itself. Choose Stable or Pre-release in Settings > Updates.\n- The sprinkler AI is downloaded the first time you need it, so the app is half the size.\n- Drift fix works with every sprinkler when it uses the AI.\n- Walks stop on time instead of a little too far.\n- The Discord bot works, and Send test tells you what is wrong with it.",
-  "pub_date": "2026-12-30T01:09:41.020Z",
+  "version": "0.2.0-beta.2",
+  "notes": "- Added \"Before you start\" warning\n- Fixed \"Input cleanup failed\" error",
+  "pub_date": "2026-12-30T11:54:44.785Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CuzImSlymi/RustyNatro/releases/download/v0.2.0-beta.1/Rusty-Natro.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeDJydzJGd29LVUNsU3JmMlhrSXArYVZoazMwb05JU29VNk9OUHorSDBzemozbnNrRFlnTFZOMi9adkY4VzZGTHE5THV5emtOTkJzNjhlNE9XNU1KM2tZQlpUbmxuZVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTkyOTgwCWZpbGU6UnVzdHktTmF0cm8uZXhlCXZlcnNpb246MC4yLjAtYmV0YS4xCmFva1VIaUhyN1BuVGJvUEhPWDZodUdVaDcwU1pxU0pNOE10aGpXMk54dGNLS2J3ak5wejBsNjQ2b000Q1F6a3g1U09MV2E5dGpWZytqbE43SGVCOUJRPT0K"
+      "url": "https://github.com/CuzImSlymi/RustyNatro/releases/download/v0.2.0-beta.2/Rusty-Natro.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeDJydzJGd29LVUpGb1VWYWRSd0RTVzR4Mzc5TWxuNlNkclBLdGVESEg5Zm5pdGlqNm9xYjdOdkRsVWVHVml3ZHViQjNaTW41UCtrLzd1S051NTgrQ0ZOelFISDF2K0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjMxNjg0CWZpbGU6UnVzdHktTmF0cm8uZXhlCXZlcnNpb246MC4yLjAtYmV0YS4yCitTejZ4WTNEU0M5ajNsVm14MFNrZ2RrZnJhREczOFNDMENUVEFkVnBOVmw4YnpEREF5MjFzblNobUtUY2ZTbERVRWZ3UCtsNWtlelVIb3RCdmpoc0NBPT0K"
     }
   }
 }
