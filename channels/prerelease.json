@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0-beta.2",
-  "notes": "- Added \"Before you start\" warning\n- Fixed \"Input cleanup failed\" error",
-  "pub_date": "2026-12-30T11:54:44.785Z",
+  "version": "0.2.0-beta.3",
+  "notes": "- Fixed rejoin getting stuck when Roblox updates\n- Fixed macro stopping for good after errors",
+  "pub_date": "2026-12-31T11:58:06.191Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CuzImSlymi/RustyNatro/releases/download/v0.2.0-beta.2/Rusty-Natro.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeDJydzJGd29LVUpGb1VWYWRSd0RTVzR4Mzc5TWxuNlNkclBLdGVESEg5Zm5pdGlqNm9xYjdOdkRsVWVHVml3ZHViQjNaTW41UCtrLzd1S051NTgrQ0ZOelFISDF2K0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjMxNjg0CWZpbGU6UnVzdHktTmF0cm8uZXhlCXZlcnNpb246MC4yLjAtYmV0YS4yCitTejZ4WTNEU0M5ajNsVm14MFNrZ2RrZnJhREczOFNDMENUVEFkVnBOVmw4YnpEREF5MjFzblNobUtUY2ZTbERVRWZ3UCtsNWtlelVIb3RCdmpoc0NBPT0K"
+      "url": "https://github.com/CuzImSlymi/RustyNatro/releases/download/v0.2.0-beta.3/Rusty-Natro.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeDJydzJGd29LVUVibGdpSm5DVUJoMkxQMmFyaDdWWHZQV2lsbGJrdWR2OFdIeExjUERTMGhIMnhucmNPcFhobE4raStiTzc2MmNiM2ZUK1F0eHJYTHBnMFpxQnI0SmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE4Mjg2CWZpbGU6UnVzdHktTmF0cm8uZXhlCXZlcnNpb246MC4yLjAtYmV0YS4zCkpyWFQzNjh4ZjdDNi9tUElDR0hlQ0p1RzFsdmJhVzQ3QWJOYUFPelNMbUMrTGpySHlWTFNTNTQ5azIyTS9tTGVyRmVZWGE2ZFpxK293TWJZeWU5eUFRPT0K"
     }
   }
 }
