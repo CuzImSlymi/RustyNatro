@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0-beta.5",
-  "notes": "- Fixed planter detection\n- Fixed planter paths\n- Fixed losing the bag when walking back to the hive\n- Fixed balloon not converting after a reset\n- Fixed Robo Pass and Ant Pass detection\n- Fixed Blender, Sticker Stack and Memory Match\n- Fixed gathering stopping while taking damage\n- Fixed paths for Pepper, Rose, Dandelion and Extreme Memory Match\n- Improved planters and quests\n- Added a warning when HDR is on",
-  "pub_date": "2027-01-01T13:46:05.630Z",
+  "version": "0.2.0-beta.9",
+  "notes": "- Added Coco Combo Catcher pattern\n- Added our own pattern files (.rus)\n- Added copy and paste buttons for field settings\n- Added pasting Revolution field settings\n- Sorted the pattern list",
+  "pub_date": "2027-01-01T17:03:19.394Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CuzImSlymi/RustyNatro/releases/download/v0.2.0-beta.5/Rusty-Natro.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeDJydzJGd29LVU5nVzJ5STJHWTZSVDBjMXdIT25obFFzMUwxRTQxOWxnTUFycEJ0RTBkbTRtTG5TZ0tJWkkwQUk0aVJRSGZHeDB3VEdDM3hnQ0FPdWFRYXp1MWFBOXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODExMTY1CWZpbGU6UnVzdHktTmF0cm8uZXhlCXZlcnNpb246MC4yLjAtYmV0YS41CmxiNml3WFRKVENEMy9hSVEvZS9USXg3eTNVekNMNHlYZTI0Y2Z5QVROTVJyakJTRjFSZCtTbncrUUhQSmtWWkNBTDkwVll6Q1VOb3lWSUhqZisxbkRnPT0K"
+      "url": "https://github.com/CuzImSlymi/RustyNatro/releases/download/v0.2.0-beta.9/Rusty-Natro.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeDJydzJGd29LVUJ0ZllFYTRIeDd3T1hrMGNYY0VvdmNtOWV1MFR0L2ZHWWZjT2FUVGdGTnBURmpuSDhadUt6RDRVZGdzWDZQeWwvMnBncEFSdkt6S3hXYzZ6OUNBUWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIyOTk5CWZpbGU6UnVzdHktTmF0cm8uZXhlCXZlcnNpb246MC4yLjAtYmV0YS45CkRlUExtNnVNSmpJNDVTeUVQMWQ2Zm8rWWFJbWQ3b3J4UEFFcmluMUgrdjVZSHM1OUlCalo1cDc4UEtKazVkNmZrSllaWmtiV3IrM1I4U3VFWjUrY0NRPT0K"
     }
   }
 }
